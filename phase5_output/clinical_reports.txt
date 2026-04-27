@@ -1,0 +1,65 @@
+------------------------------------------------
+PRISM-BC Clinical Decision Report
+Patient ID: PRISM-0000
+------------------------------------------------
+Patient Profile:
+  Age: 76 | Stage: 2.0 | Grade: 3.0
+  ER+, PR-, HER2- | Normal | NPI: 6.04
+
+TREATMENT RECOMMENDATIONS:
+  Rank 1 -> Endocrine
+            Predicted relative survival gain vs Endocrine: +0.0 months
+
+
+------------------------------------------------
+PRISM-BC Clinical Decision Report
+Patient ID: PRISM-0001
+------------------------------------------------
+Patient Profile:
+  Age: 43 | Stage: 1.0 | Grade: 3.0
+  ER+, PR+, HER2- | Normal | NPI: 4.02
+
+TREATMENT RECOMMENDATIONS:
+  Rank 1 -> Endocrine
+            Predicted relative survival gain vs Endocrine: +0.0 months
+
+
+------------------------------------------------
+PRISM-BC Clinical Decision Report
+Patient ID: PRISM-0002
+------------------------------------------------
+Patient Profile:
+  Age: 49 | Stage: 2.0 | Grade: 2.0
+  ER+, PR+, HER2- | Normal | NPI: 4.03
+
+TREATMENT RECOMMENDATIONS:
+  Rank 1 -> Chemo
+            Predicted relative survival gain vs Endocrine: +10.8 months
+
+
+------------------------------------------------
+PRISM-BC Clinical Decision Report
+Patient ID: PRISM-0003
+------------------------------------------------
+Patient Profile:
+  Age: 48 | Stage: 2.0 | Grade: 2.0
+  ER+, PR+, HER2- | Normal | NPI: 4.05
+
+TREATMENT RECOMMENDATIONS:
+  Rank 1 -> Endocrine
+            Predicted relative survival gain vs Endocrine: +0.0 months
+
+
+------------------------------------------------
+PRISM-BC Clinical Decision Report
+Patient ID: PRISM-0004
+------------------------------------------------
+Patient Profile:
+  Age: 77 | Stage: 2.0 | Grade: 3.0
+  ER+, PR+, HER2- | Normal | NPI: 6.08
+
+TREATMENT RECOMMENDATIONS:
+  Rank 1 -> Endocrine
+            Predicted relative survival gain vs Endocrine: +0.0 months
+
+
